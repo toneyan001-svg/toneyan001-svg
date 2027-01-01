@@ -4,6 +4,8 @@
 
 Я создаю Olympus в Армении для компаний и исследователей безопасности из разных стран. Ещё я разрабатываю программы для Windows, которые помогают расследовать инциденты и защищать файлы.
 
+**Для сотрудничества**　[admin@olympus.toneyan.site](mailto:admin@olympus.toneyan.site)
+
 ## Мои проекты
 
 ### Olympus　·　Запустить программу Bug Bounty
@@ -16,13 +18,13 @@
 
 Узнайте, что произошло после 47 неудачных попыток входа. Сравните события на разных компьютерах и определите, какие из них относятся к одному сеансу.
 
-[**Открыть демо в браузере →**](https://toneyan001-svg.github.io/OLYMPUS-BLINDSPOT/?lang=ru)　·　[Репозиторий](https://github.com/toneyan001-svg/OLYMPUS-BLINDSPOT)
+[**Открыть демо в браузере →**](https://toneyan001-svg.github.io/OLYMPUS-BLINDSPOT/?lang=ru)　·　[Видео · 39 с](https://toneyan001-svg.github.io/OLYMPUS-BLINDSPOT/tour.mp4)　·　[Репозиторий](https://github.com/toneyan001-svg/OLYMPUS-BLINDSPOT)
 
 ### LIMIT　·　Защитить папку в Windows
 
 Ограничьте запись в выбранные папки, храните зашифрованные версии файлов и восстанавливайте копии в отдельную папку.
 
-[**Скачать для Windows →**](https://github.com/toneyan001-svg/OLYMPUS-LIMIT/releases/latest)　·　[Репозиторий](https://github.com/toneyan001-svg/OLYMPUS-LIMIT)
+[**Открыть демо в браузере →**](https://toneyan001-svg.github.io/OLYMPUS-LIMIT/?lang=ru)　·　[Видео · 41 с](https://toneyan001-svg.github.io/OLYMPUS-LIMIT/tour.mp4)　·　[Скачать для Windows](https://github.com/toneyan001-svg/OLYMPUS-LIMIT/releases/latest)　·　[Репозиторий](https://github.com/toneyan001-svg/OLYMPUS-LIMIT)
 
 ---
 

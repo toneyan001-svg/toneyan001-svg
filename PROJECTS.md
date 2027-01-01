@@ -2,11 +2,13 @@
 
 # Olympus projects
 
+**Business inquiries**　[admin@olympus.toneyan.site](mailto:admin@olympus.toneyan.site)
+
 | I want to… | Start here | What you need |
 | --- | --- | --- |
 | See how a private bug bounty works | [Olympus](#olympus) | A browser |
 | Investigate a sample sign-in | [BLINDSPOT](#blindspot) | A browser and a minute |
-| Try folder protection and recovery | [LIMIT](#limit) | Windows x64 and a disposable test folder |
+| Try folder protection and recovery | [LIMIT](#limit) | A browser for the demo, Windows x64 for real files |
 
 ## Olympus
 
@@ -30,14 +32,14 @@ For a first walkthrough, open the platform demo. Follow a sample report from sub
 
 The browser demo uses sample events. The Windows desktop app is in public beta. Its test builds are unsigned. Review the [verification instructions](https://github.com/toneyan001-svg/OLYMPUS-BLINDSPOT/blob/main/docs/SIGNING.md) before trying them.
 
-[**Replay the case →**](https://toneyan001-svg.github.io/OLYMPUS-BLINDSPOT/?lang=en) · [Հայերեն](https://toneyan001-svg.github.io/OLYMPUS-BLINDSPOT/?lang=hy) · [Русский](https://toneyan001-svg.github.io/OLYMPUS-BLINDSPOT/?lang=ru) · [Windows builds](https://github.com/toneyan001-svg/OLYMPUS-BLINDSPOT/releases)
+[**Replay the case →**](https://toneyan001-svg.github.io/OLYMPUS-BLINDSPOT/?lang=en) · [Հայերեն](https://toneyan001-svg.github.io/OLYMPUS-BLINDSPOT/?lang=hy) · [Русский](https://toneyan001-svg.github.io/OLYMPUS-BLINDSPOT/?lang=ru) · [Video · 39s](https://toneyan001-svg.github.io/OLYMPUS-BLINDSPOT/tour.mp4) · [Windows builds](https://github.com/toneyan001-svg/OLYMPUS-BLINDSPOT/releases)
 
 ## LIMIT
 
-**Can I recover the version I meant to keep?** Start with a copy of a sample document. Save a version, make a change and restore the earlier version to an empty folder. Compare both files before protecting working data.
+**Can I recover the version I meant to keep?** Open the browser demo and try restoring a launch brief. Compare the draft and approved versions, then check that the original file stays untouched. All the examples run in memory.
 
 [![LIMIT protection center showing a sample folder and backup status](https://raw.githubusercontent.com/toneyan001-svg/OLYMPUS-LIMIT/main/docs/center.png)](https://github.com/toneyan001-svg/OLYMPUS-LIMIT)
 
 Folder rules control writes. Encrypted versions help with recovery. Keep a separate offline backup and test that you can restore it.
 
-[**Windows release →**](https://github.com/toneyan001-svg/OLYMPUS-LIMIT/releases/latest) · [Security model](https://github.com/toneyan001-svg/OLYMPUS-LIMIT/blob/main/SECURITY.md) · [Test results](https://github.com/toneyan001-svg/OLYMPUS-LIMIT/blob/main/TESTS.md)
+[**Try recovery →**](https://toneyan001-svg.github.io/OLYMPUS-LIMIT/?lang=en) · [Հայերեն](https://toneyan001-svg.github.io/OLYMPUS-LIMIT/?lang=hy) · [Русский](https://toneyan001-svg.github.io/OLYMPUS-LIMIT/?lang=ru) · [Video · 41s](https://toneyan001-svg.github.io/OLYMPUS-LIMIT/tour.mp4) · [Windows release](https://github.com/toneyan001-svg/OLYMPUS-LIMIT/releases/latest) · [Security model](https://github.com/toneyan001-svg/OLYMPUS-LIMIT/blob/main/SECURITY.md) · [Test results](https://github.com/toneyan001-svg/OLYMPUS-LIMIT/blob/main/TESTS.md)
